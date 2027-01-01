@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0F2137" />
+    <meta
+      name="description"
+      content="Penye — Sistem Pencatatan dan Pelaporan Data Kostum Hybrid Offline-Online dengan Google Spreadsheet sebagai Database Utama"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Penye" />
+    <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>Penye — Sistem Pencatatan & Pelaporan Data Kostum</title>
+    <style>
+      #penye-splash {
+        position: fixed;
+        inset: 0;
+        background: #0f2137;
+        color: #ffffff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      }
+      #root:not(:empty) + #penye-splash {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="penye-splash" aria-hidden="true">
+      <img src="/icons/icon.svg" alt="" width="56" height="56" />
+      <div style="font-size: 20px; font-weight: 700; letter-spacing: -0.02em">Penye</div>
+      <div style="font-size: 13px; color: #94a3b8">Memuat sistem manajemen kostum...</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
